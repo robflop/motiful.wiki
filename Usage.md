@@ -11,7 +11,7 @@ If a tag cannot be found (e.g. you do *not* have a tag called `name`), motiful w
 
 In addition to this, it is possible to use on-the-fly evaluation using the `eval` keyword as tag name. To evaluate using this, provide the tag in a fashion such as this:
 
-`My name is [eval: client.user.username]!`.
+`My name is [eval: message.client.user.username]!`.
 
 Motiful will then evaluate the code behind the keyword, resulting in a text of `My name is robflop`, if we assume that your username is `robflop`.
 
